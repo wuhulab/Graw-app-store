@@ -1,0 +1,6 @@
+name: "Intranet Mapping"
+description: >
+  Splits intranet mapping out of the panel core into an on-demand plugin: reverse-proxy HTTP
+  services on the current node through the panel with iframe preview and new-tab access;
+  data follows the node (remote nodes via the Agent tunnel). Installing it adds the entry.
+category: "Plugin Zone"

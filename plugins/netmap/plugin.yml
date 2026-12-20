@@ -1,0 +1,21 @@
+# ============================================================
+# Graw 插件专区 - 内网映射（面板插件）
+# ============================================================
+
+api_version: 1
+id: netmap
+name: "内网映射"
+version: "1.0.0"
+kind: panel
+module: netmap
+category: "插件专区"
+author: "Graw Team"
+description: >
+  将内网映射拆分为按需安装的插件：把当前节点的内网 HTTP 服务经面板反代访问，
+  支持 iframe 预览与新标签打开，数据随节点走（远端经 Agent 代理）。安装后出现「内网映射」入口。
+homepage: "https://github.com/wuhulab/Graw"
+
+tags:
+  - "插件"
+  - "网络"
+  - "官方"

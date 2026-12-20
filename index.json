@@ -3,8 +3,9 @@
     "name": "Graw Community App Store",
     "repo": "wuhulab/Graw",
     "base_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/",
-    "updated_at": "2026-08-18T15:59:32.453326+00:00",
-    "app_count": 93
+    "updated_at": "2026-12-20T05:35:36.206426+00:00",
+    "app_count": 93,
+    "plugin_count": 4
   },
   "apps": [
     {
@@ -6306,6 +6307,108 @@
             "PGID": "GID de la funkciiga uzanto",
             "UMASK": "Dosierpermesa masko"
           }
+        }
+      }
+    }
+  ],
+  "plugins": [
+    {
+      "id": "ai-assistant",
+      "name": "AI 助手",
+      "description": "将 AI 助手拆分为按需安装的插件：管理 OpenAI 兼容模型账号并做对话测试、 查看 NVIDIA GPU 状态、登记 MCP HTTP 端点并测试连通性。安装后出现「AI 助手」入口。",
+      "category": "插件专区",
+      "kind": "panel",
+      "module": "ai",
+      "version": "1.0.0",
+      "author": "Graw Team",
+      "homepage": "https://github.com/wuhulab/Graw",
+      "tags": [
+        "插件",
+        "AI",
+        "官方"
+      ],
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/ai-assistant/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/ai-assistant/plugin.yml",
+      "translations": {
+        "en": {
+          "name": "AI Assistant",
+          "description": "Splits the AI assistant out of the panel core into an on-demand plugin: manage OpenAI-compatible model accounts and test chat, inspect NVIDIA GPU status, and register MCP HTTP endpoints with connectivity tests. Installing it adds the \"AI Assistant\" entry.",
+          "category": "Plugin Zone"
+        }
+      }
+    },
+    {
+      "id": "frp",
+      "name": "FRP 内网穿透",
+      "description": "将 FRP 内网穿透能力从面板内核拆分为按需安装的插件：支持 frpc / frps 模式切换、 代理规则管理、配置预览与进程启停。安装后桌面与面板侧边栏自动出现「Frp内网穿透」入口。",
+      "category": "插件专区",
+      "kind": "panel",
+      "module": "frp",
+      "version": "1.0.0",
+      "author": "Graw Team",
+      "homepage": "https://github.com/wuhulab/Graw",
+      "tags": [
+        "插件",
+        "网络",
+        "官方"
+      ],
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/frp/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/frp/plugin.yml",
+      "translations": {
+        "en": {
+          "name": "FRP Intranet Tunneling",
+          "description": "Splits FRP intranet tunneling out of the panel core into an on-demand plugin: switch between frpc / frps modes, manage proxy rules, preview configuration and start/stop the process. Installing it adds the \"FRP Intranet Tunneling\" entry to the desktop and sidebar.",
+          "category": "Plugin Zone"
+        }
+      }
+    },
+    {
+      "id": "netmap",
+      "name": "内网映射",
+      "description": "将内网映射拆分为按需安装的插件：把当前节点的内网 HTTP 服务经面板反代访问， 支持 iframe 预览与新标签打开，数据随节点走（远端经 Agent 代理）。安装后出现「内网映射」入口。",
+      "category": "插件专区",
+      "kind": "panel",
+      "module": "netmap",
+      "version": "1.0.0",
+      "author": "Graw Team",
+      "homepage": "https://github.com/wuhulab/Graw",
+      "tags": [
+        "插件",
+        "网络",
+        "官方"
+      ],
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/netmap/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/netmap/plugin.yml",
+      "translations": {
+        "en": {
+          "name": "Intranet Mapping",
+          "description": "Splits intranet mapping out of the panel core into an on-demand plugin: reverse-proxy HTTP services on the current node through the panel with iframe preview and new-tab access; data follows the node (remote nodes via the Agent tunnel). Installing it adds the entry.",
+          "category": "Plugin Zone"
+        }
+      }
+    },
+    {
+      "id": "vpn",
+      "name": "VPN 转发策略",
+      "description": "将 VPN 转发策略拆分为按需安装的插件：支持 Clash 兼容订阅生成、端口转发 / 全局代理策略、 节点管理、核心托管与低占用看门狗。安装后桌面与面板侧边栏自动出现「VPN转发策略」入口。",
+      "category": "插件专区",
+      "kind": "panel",
+      "module": "vpn",
+      "version": "1.0.0",
+      "author": "Graw Team",
+      "homepage": "https://github.com/wuhulab/Graw",
+      "tags": [
+        "插件",
+        "网络",
+        "官方"
+      ],
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/vpn/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/vpn/plugin.yml",
+      "translations": {
+        "en": {
+          "name": "VPN Forwarding Policy",
+          "description": "Splits VPN forwarding policy out of the panel core into an on-demand plugin: Clash-compatible subscription generation, port-forward / global-proxy policies, node management, core hosting and a low-usage watchdog. Installing it adds the \"VPN Forwarding Policy\" entry.",
+          "category": "Plugin Zone"
         }
       }
     }

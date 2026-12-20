@@ -1,0 +1,6 @@
+name: "FRP Intranet Tunneling"
+description: >
+  Splits FRP intranet tunneling out of the panel core into an on-demand plugin: switch between
+  frpc / frps modes, manage proxy rules, preview configuration and start/stop the process.
+  Installing it adds the "FRP Intranet Tunneling" entry to the desktop and sidebar.
+category: "Plugin Zone"

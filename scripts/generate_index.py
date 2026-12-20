@@ -46,6 +46,7 @@ except ImportError:  # pragma: no cover - CI 会安装 PyYAML
 
 APP_STORE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APPS_DIR = os.path.join(APP_STORE_DIR, "apps")
+PLUGINS_DIR = os.path.join(APP_STORE_DIR, "plugins")
 INDEX_PATH = os.path.join(APP_STORE_DIR, "index.json")
 
 # 需要置底的应用（排到列表末尾）：如 alist 有社区版本建议，不宜置顶
@@ -349,9 +350,71 @@ def collect_apps(repo: str):
     return apps, warnings
 
 
+def collect_plugins(repo: str):
+    """扫描 plugins/ 目录（插件专区），返回 (插件列表, warnings 列表)。
+
+    插件清单为 plugin.yml（GPOP v1，含 kind=panel/module 的面板插件）。
+    输出条目供面板「插件专区」渲染与安装：
+      { id, name, description, category, kind, module, version, author, homepage,
+        tags, icon, manifest_url, translations? }
+    """
+    plugins = []
+    warnings = []
+    if not os.path.isdir(PLUGINS_DIR):
+        return plugins, warnings
+
+    for entry in sorted(os.listdir(PLUGINS_DIR)):
+        pdir = os.path.join(PLUGINS_DIR, entry)
+        if not os.path.isdir(pdir) or entry.startswith("."):
+            continue
+        manifest_path = os.path.join(pdir, "plugin.yml")
+        if not os.path.isfile(manifest_path):
+            warnings.append(f"[plugin:{entry}] 缺少 plugin.yml，已跳过")
+            continue
+        try:
+            meta = load_yml(manifest_path)
+        except Exception as e:
+            warnings.append(f"[plugin:{entry}] plugin.yml 解析失败: {e}")
+            continue
+        plugin_id = str(meta.get("id") or entry)
+        if not meta.get("name") or not meta.get("description"):
+            warnings.append(f"[plugin:{entry}] plugin.yml 缺少 name 或 description")
+
+        icon_rel = f"plugins/{plugin_id}/icon.png"
+        icon_found = os.path.isfile(os.path.join(pdir, "icon.png"))
+        if not icon_found:
+            icon_rel = f"plugins/{plugin_id}/icon.svg"
+            icon_found = os.path.isfile(os.path.join(pdir, "icon.svg"))
+        if not icon_found:
+            warnings.append(f"[plugin:{entry}] 缺少 icon.png / icon.svg")
+
+        translations = _parse_i18n(pdir)
+        kind = str(meta.get("kind") or "app")
+        item = {
+            "id": plugin_id,
+            "name": str(meta.get("name") or plugin_id),
+            "description": str(meta.get("description") or "").strip(),
+            "category": str(meta.get("category") or "插件专区"),
+            "kind": kind,
+            "module": str(meta.get("module") or ""),
+            "version": str(meta.get("version") or "1.0.0"),
+            "author": str(meta.get("author") or ""),
+            "homepage": str(meta.get("homepage") or ""),
+            "tags": meta.get("tags") or [],
+            "icon": _file_url(repo, icon_rel),
+            "manifest_url": _file_url(repo, f"plugins/{plugin_id}/plugin.yml"),
+        }
+        if translations:
+            item["translations"] = translations
+        plugins.append(item)
+    return plugins, warnings
+
+
 def main() -> int:
     repo = _resolve_repo()
     apps, warnings = collect_apps(repo)
+    plugins, plugin_warnings = collect_plugins(repo)
+    warnings.extend(plugin_warnings)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
 
     index = {
@@ -361,8 +424,10 @@ def main() -> int:
             "base_url": f"https://raw.githubusercontent.com/{repo}/gh-pages/",
             "updated_at": now,
             "app_count": len(apps),
+            "plugin_count": len(plugins),
         },
         "apps": apps,
+        "plugins": plugins,
     }
 
     os.makedirs(os.path.dirname(INDEX_PATH), exist_ok=True)
@@ -373,6 +438,9 @@ def main() -> int:
     print(f"[app-store] 应用数量: {len(apps)}")
     for a in apps:
         print(f"  - {a['id']} ({a['name']}) v{a['version']}")
+    print(f"[app-store] 插件专区数量: {len(plugins)}")
+    for p in plugins:
+        print(f"  - [plugin] {p['id']} ({p['name']}) v{p['version']}")
     for w in warnings:
         print(f"[warn] {w}")
     print(f"[app-store] 已写入: {INDEX_PATH}")

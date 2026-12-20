@@ -6,6 +6,7 @@ Graw 社区应用商店（Graw Community App Store）是一个基于 **GitHub + 
 - **Docker 为底层**：每个应用都是一个 docker-compose.yml，面板在本机执行 `docker compose up -d` 一键部署。
 - **GitHub 链接即应用**：应用元数据、图标、compose 模板全部托管在 GitHub，通过 GitHub Pages 对外发布。
 - **面板拉取索引**：Graw 面板启动应用商店时请求 `index.json`，解析后渲染出应用列表，点击「安装」填写参数即可部署。
+- **插件专区**：`index.json` 的 `plugins` 字段发布 GPOP 插件（如 frp / vpn / netmap / ai-assistant 面板插件），在面板「应用商店 → 插件专区」按需安装/启停/卸载。
 
 ---
 
@@ -13,7 +14,7 @@ Graw 社区应用商店（Graw Community App Store）是一个基于 **GitHub + 
 
 ```
 app-store/
-├── index.json            # 统一索引（CI 自动生成，含全部应用元数据）
+├── index.json            # 统一索引（CI 自动生成，含全部应用与插件专区元数据）
 ├── index.html            # GitHub Pages 入口页（指向 index.json）
 ├── apps/                 # 应用目录，每个应用一个子目录
 │   └── <app-id>/
@@ -23,12 +24,35 @@ app-store/
 │       ├── i18n.ja.yml          # 多语言翻译（可选）：日语
 │       ├── i18n.eo.yml          # 多语言翻译（可选）：世界语
 │       └── icon.png / icon.svg  # 应用图标（建议 256x256，PNG 或 SVG）
+├── plugins/              # 插件专区：GPOP 插件（面板插件 kind=panel / 应用插件 kind=app）
+│   └── <plugin-id>/
+│       ├── plugin.yml           # 插件清单（GPOP v1；面板插件声明 kind/module）
+│       ├── docker-compose.yml   # 仅 kind=app 的应用插件需要
+│       ├── i18n.en.yml          # 可选：英文翻译
+│       └── icon.png / icon.svg  # 插件图标
 └── scripts/
-    ├── generate_index.py # 扫描 apps/ 生成 index.json 的脚本
+    ├── generate_index.py # 扫描 apps/ 与 plugins/ 生成 index.json 的脚本
     ├── batch_add_apps.py # 批量生成应用定义（compose + data.yml + 图标）的核心脚本
     ├── add_categories.py # 为已有 data.yml 补写 category 分类字段（幂等）
     └── download_icons.py # 批量下载官方图标的脚本
 ```
+
+### 插件专区（plugins/）
+
+面板的「应用商店 → 插件专区」页签读取 `index.json` 的 `plugins` 字段，列出并安装
+GPOP 插件。当前官方面板插件（`kind: panel`，不启动容器，只登记注册表并启用面板内置模块）：
+
+| 插件 ID | 模块 | 说明 |
+| --- | --- | --- |
+| `frp` | `frp` | FRP 内网穿透（frpc / frps 配置、代理规则、启停） |
+| `vpn` | `vpn` | VPN 转发策略（Clash 订阅、端口转发 / 全局代理、核心托管） |
+| `netmap` | `netmap` | 内网映射（当前节点内网 HTTP 服务反代访问） |
+| `ai-assistant` | `ai` | AI 助手（模型账号 / GPU 监控 / MCP 端点） |
+
+`plugin.yml` 最少包含：`api_version: 1`、`id`、`name`、`version`、`description`、
+`kind: panel`、`module`（四选一），可选 `author` / `category` / `homepage` / `tags`。
+安装后对应功能入口会立即出现在面板桌面与侧边栏；卸载/停用后接口与入口同步隐藏。
+协议细节见仓库根目录 `docs/plugin-protocol.md`。
 
 ---
 

@@ -1,0 +1,6 @@
+name: "VPN Forwarding Policy"
+description: >
+  Splits VPN forwarding policy out of the panel core into an on-demand plugin: Clash-compatible
+  subscription generation, port-forward / global-proxy policies, node management, core hosting
+  and a low-usage watchdog. Installing it adds the "VPN Forwarding Policy" entry.
+category: "Plugin Zone"
