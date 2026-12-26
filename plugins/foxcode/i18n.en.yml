@@ -1,0 +1,6 @@
+name: "Foxcode"
+description: >
+  Splits Foxcode out of the panel core into an on-demand plugin: installing it adds the
+  "Foxcode" entry to the desktop and sidebar. Clicking opens a terminal and automatically
+  runs the foxcode command (reminding to pip install foxcode2 on first use).
+category: "Plugin Zone"

@@ -1,0 +1,21 @@
+# ============================================================
+# Graw 插件专区 - Foxcode（面板插件）
+# ============================================================
+
+api_version: 1
+id: foxcode
+name: "Foxcode"
+version: "1.0.0"
+kind: panel
+module: foxcode
+category: "插件专区"
+author: "Graw Team"
+description: >
+  将 Foxcode 拆分为按需安装的插件：安装后桌面与面板侧边栏自动出现「Foxcode」入口，
+  点击打开终端并自动输入 foxcode 命令启动（首次提示需要 pip install foxcode2）。
+homepage: "https://github.com/wuhulab/Graw"
+
+tags:
+  - "插件"
+  - "工具"
+  - "官方"

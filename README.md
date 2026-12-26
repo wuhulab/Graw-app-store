@@ -6,7 +6,7 @@ Graw 社区应用商店（Graw Community App Store）是一个基于 **GitHub + 
 - **Docker 为底层**：每个应用都是一个 docker-compose.yml，面板在本机执行 `docker compose up -d` 一键部署。
 - **GitHub 链接即应用**：应用元数据、图标、compose 模板全部托管在 GitHub，通过 GitHub Pages 对外发布。
 - **面板拉取索引**：Graw 面板启动应用商店时请求 `index.json`，解析后渲染出应用列表，点击「安装」填写参数即可部署。
-- **插件专区**：`index.json` 的 `plugins` 字段发布 GPOP 插件（如 frp / vpn / netmap / ai-assistant 面板插件），在面板「应用商店 → 插件专区」按需安装/启停/卸载。
+- **插件专区**：`index.json` 的 `plugins` 字段发布 GPOP 插件（如 frp / vpn / netmap / ai-assistant / foxcode 面板插件），在面板「应用商店 → 插件专区」按需安装/启停/卸载。
 
 ---
 
@@ -48,9 +48,10 @@ GPOP 插件。当前官方面板插件（`kind: panel`，不启动容器，只�
 | `vpn` | `vpn` | VPN 转发策略（Clash 订阅、端口转发 / 全局代理、核心托管） |
 | `netmap` | `netmap` | 内网映射（当前节点内网 HTTP 服务反代访问） |
 | `ai-assistant` | `ai` | AI 助手（模型账号 / GPU 监控 / MCP 端点） |
+| `foxcode` | `foxcode` | Foxcode（打开终端并自动输入 foxcode 命令启动） |
 
 `plugin.yml` 最少包含：`api_version: 1`、`id`、`name`、`version`、`description`、
-`kind: panel`、`module`（四选一），可选 `author` / `category` / `homepage` / `tags`。
+`kind: panel`、`module`（五选一），可选 `author` / `category` / `homepage` / `tags`。
 安装后对应功能入口会立即出现在面板桌面与侧边栏；卸载/停用后接口与入口同步隐藏。
 协议细节见仓库根目录 `docs/plugin-protocol.md`。
 

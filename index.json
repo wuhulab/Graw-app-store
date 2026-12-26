@@ -3,9 +3,9 @@
     "name": "Graw Community App Store",
     "repo": "wuhulab/Graw",
     "base_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/",
-    "updated_at": "2026-12-20T05:35:36.206426+00:00",
+    "updated_at": "2026-12-26T08:17:21.695047+00:00",
     "app_count": 93,
-    "plugin_count": 4
+    "plugin_count": 5
   },
   "apps": [
     {
@@ -6333,6 +6333,31 @@
         "en": {
           "name": "AI Assistant",
           "description": "Splits the AI assistant out of the panel core into an on-demand plugin: manage OpenAI-compatible model accounts and test chat, inspect NVIDIA GPU status, and register MCP HTTP endpoints with connectivity tests. Installing it adds the \"AI Assistant\" entry.",
+          "category": "Plugin Zone"
+        }
+      }
+    },
+    {
+      "id": "foxcode",
+      "name": "Foxcode",
+      "description": "将 Foxcode 拆分为按需安装的插件：安装后桌面与面板侧边栏自动出现「Foxcode」入口， 点击打开终端并自动输入 foxcode 命令启动（首次提示需要 pip install foxcode2）。",
+      "category": "插件专区",
+      "kind": "panel",
+      "module": "foxcode",
+      "version": "1.0.0",
+      "author": "Graw Team",
+      "homepage": "https://github.com/wuhulab/Graw",
+      "tags": [
+        "插件",
+        "工具",
+        "官方"
+      ],
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/foxcode/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/foxcode/plugin.yml",
+      "translations": {
+        "en": {
+          "name": "Foxcode",
+          "description": "Splits Foxcode out of the panel core into an on-demand plugin: installing it adds the \"Foxcode\" entry to the desktop and sidebar. Clicking opens a terminal and automatically runs the foxcode command (reminding to pip install foxcode2 on first use).",
           "category": "Plugin Zone"
         }
       }
