@@ -400,6 +400,7 @@ def collect_plugins(repo: str):
             "version": str(meta.get("version") or "1.0.0"),
             "author": str(meta.get("author") or ""),
             "homepage": str(meta.get("homepage") or ""),
+            "source": str(meta.get("source") or ""),
             "tags": meta.get("tags") or [],
             "icon": _file_url(repo, icon_rel),
             "manifest_url": _file_url(repo, f"plugins/{plugin_id}/plugin.yml"),

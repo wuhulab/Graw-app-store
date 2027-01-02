@@ -48,7 +48,7 @@ GPOP 插件。当前官方面板插件（`kind: panel`，不启动容器，只�
 | `vpn` | `vpn` | VPN 转发策略（Clash 订阅、端口转发 / 全局代理、核心托管） |
 | `netmap` | `netmap` | 内网映射（当前节点内网 HTTP 服务反代访问） |
 | `ai-assistant` | `ai` | AI 助手（模型账号 / GPU 监控 / MCP 端点） |
-| `foxcode` | `foxcode` | Foxcode（打开终端并自动输入 foxcode 命令启动） |
+| `foxcode` | `foxcode` | Foxcode（打开终端并自动输入 foxcode 命令启动；独立插件项目：<https://github.com/wuhulab/Graw-Plugin-FoxCode>） |
 
 `plugin.yml` 最少包含：`api_version: 1`、`id`、`name`、`version`、`description`、
 `kind: panel`、`module`（五选一），可选 `author` / `category` / `homepage` / `tags`。

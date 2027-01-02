@@ -1,9 +1,9 @@
 {
   "store": {
     "name": "Graw Community App Store",
-    "repo": "wuhulab/Graw",
-    "base_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/",
-    "updated_at": "2026-12-26T08:17:21.695047+00:00",
+    "repo": "wuhulab/Graw-app-store",
+    "base_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/",
+    "updated_at": "2027-01-02T04:32:32.587726+00:00",
     "app_count": 93,
     "plugin_count": 5
   },
@@ -41,9 +41,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/astrbot/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/astrbot/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/astrbot/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/astrbot/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/astrbot/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/astrbot/data.yml",
       "translations": {
         "en": {
           "description": "A multi-platform AI chatbot framework supporting QQ, WeChat, Feishu, Telegram and more. It connects to mainstream LLMs and ships with a built-in WebUI management panel and a plugin ecosystem.",
@@ -104,9 +104,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/bettafish/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/bettafish/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/bettafish/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/bettafish/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/bettafish/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/bettafish/data.yml",
       "translations": {
         "en": {
           "name": "BettaFish (WeiYu)",
@@ -175,9 +175,9 @@
           "desc": "访问密码（设置后可防止陌生人使用）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/chatgpt-next-web/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/chatgpt-next-web/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/chatgpt-next-web/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/chatgpt-next-web/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/chatgpt-next-web/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/chatgpt-next-web/data.yml",
       "translations": {
         "en": {
           "description": "A cross-platform ChatGPT / multi-model chat web frontend supporting multiple LLM APIs, conversation management, Markdown and ready-to-deploy use. It is a popular self-hosted AI chat interface.",
@@ -243,9 +243,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/chinese-dos-games/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/chinese-dos-games/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/chinese-dos-games/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/chinese-dos-games/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/chinese-dos-games/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/chinese-dos-games/data.yml",
       "translations": {
         "en": {
           "name": "Chinese DOS Games Collection",
@@ -309,9 +309,9 @@
           "desc": "JWT 密钥（必填，建议长随机串）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/classworks/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/classworks/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/classworks/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/classworks/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/classworks/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/classworks/data.yml",
       "translations": {
         "en": {
           "description": "A KV storage backend for classroom display homework boards, used for homework display and data management with support for multiple class boards. Deployment requires configuring OAuth and a JWT secret.",
@@ -374,9 +374,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/clawswarm/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/clawswarm/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/clawswarm/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/clawswarm/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/clawswarm/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/clawswarm/data.yml",
       "translations": {
         "en": {
           "description": "An OpenClaw multi-agent group-chat orchestration system from 1Panel that lets multiple AI agents collaborate in group chats. It requires an OpenClaw instance and plugins to be used.",
@@ -430,9 +430,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/cloudreve/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/cloudreve/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/cloudreve/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/cloudreve/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/cloudreve/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/cloudreve/data.yml",
       "translations": {
         "en": {
           "description": "A cloud drive and file sharing platform supporting multiple storage policies including local, object and remote storage, with built-in online preview, share links and WebDAV support.",
@@ -498,9 +498,9 @@
           "desc": "sudo 密码（可选）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/code-server/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/code-server/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/code-server/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/code-server/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/code-server/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/code-server/data.yml",
       "translations": {
         "en": {
           "description": "VS Code running in the browser, letting you write code from anywhere via the web. It supports installing extensions, a terminal and Git integration, making it ideal for remote development and container environments.",
@@ -571,9 +571,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/consul/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/consul/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/consul/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/consul/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/consul/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/consul/data.yml",
       "translations": {
         "en": {
           "description": "HashiCorp's service discovery and configuration center, providing service mesh, KV storage and health checks with multi-datacenter support. This template runs in dev single-node mode and exposes the web UI.",
@@ -635,9 +635,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/cordyscrm/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/cordyscrm/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/cordyscrm/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/cordyscrm/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/cordyscrm/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/cordyscrm/data.yml",
       "translations": {
         "en": {
           "description": "A next-generation open-source AI CRM system from 1Panel that combines AI capabilities with customer relationship management. The image bundles MySQL and Redis.",
@@ -694,9 +694,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dataease/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dataease/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dataease/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dataease/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dataease/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dataease/data.yml",
       "translations": {
         "en": {
           "description": "An open-source BI analysis tool usable by everyone, supporting data source connection, chart creation, dashboards and sharing. The image bundles MySQL and Redis (v2 default port 8100).",
@@ -756,9 +756,9 @@
           "desc": "Web 登录密码（建议设置）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dbx/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dbx/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dbx/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dbx/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dbx/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dbx/data.yml",
       "translations": {
         "en": {
           "description": "An open-source database workbench supporting connections to 70+ databases for SQL queries, data browsing, schema comparison and import/export. It comes with a built-in AI assistant and MCP Server and can be self-hosted via Docker.",
@@ -821,9 +821,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/ddns-go/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/ddns-go/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/ddns-go/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/ddns-go/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/ddns-go/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/ddns-go/data.yml",
       "translations": {
         "en": {
           "description": "A simple and easy-to-use dynamic DNS tool that automatically fetches public IPv4 / IPv6 addresses and syncs them to 20+ DNS providers such as Aliyun, Tencent Cloud and Cloudflare, with a web configuration interface.",
@@ -877,9 +877,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/deepseek-harness/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/deepseek-harness/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/deepseek-harness/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/deepseek-harness/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/deepseek-harness/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/deepseek-harness/data.yml",
       "translations": {
         "en": {
           "description": "DeepSeek's official open-source AI Agent framework where everything is a plugin. It provides agents with capabilities such as file, terminal, search and planning, and ships with a built-in local web interface.",
@@ -964,9 +964,9 @@
           "desc": "SMTP 密码"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/discourse/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/discourse/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/discourse/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/discourse/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/discourse/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/discourse/data.yml",
       "translations": {
         "en": {
           "description": "An open-source community forum platform and a powerful modern BBS with built-in PostgreSQL, Redis and Nginx. It requires configuring a domain name and SMTP email.",
@@ -1050,9 +1050,9 @@
           "desc": "Compose 文件目录"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dockge/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dockge/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/dockge/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dockge/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dockge/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/dockge/data.yml",
       "translations": {
         "en": {
           "description": "A visual Docker Compose management panel that manages compose files by stack. It supports editing, starting, stopping, logs and a terminal, with a clean and beautiful interface.",
@@ -1115,9 +1115,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/excalidraw/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/excalidraw/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/excalidraw/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/excalidraw/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/excalidraw/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/excalidraw/data.yml",
       "translations": {
         "en": {
           "description": "A minimalist hand-drawn style whiteboard tool with online collaboration and export to image and SVG. Ideal for diagrams, architecture drawings and illustrations, usable without logging in.",
@@ -1171,9 +1171,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/flarum/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/flarum/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/flarum/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/flarum/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/flarum/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/flarum/data.yml",
       "translations": {
         "en": {
           "description": "An elegant, simple and extensible modern open-source forum software with a fresh interface and fast loading. It supports a rich extension ecosystem and is a great choice for building community forums.",
@@ -1232,9 +1232,9 @@
           "desc": "Runner 注册令牌（必填）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/forgejo-runner/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/forgejo-runner/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/forgejo-runner/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/forgejo-runner/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/forgejo-runner/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/forgejo-runner/data.yml",
       "translations": {
         "en": {
           "description": "A runner for Forgejo Actions that executes CI/CD pipelines for Forgejo repositories on a dedicated machine. You must first register the runner on a Forgejo instance to obtain a token.",
@@ -1291,9 +1291,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/frp/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/frp/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/frp/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/frp/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/frp/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/frp/data.yml",
       "translations": {
         "en": {
           "name": "frp (frps server)",
@@ -1374,9 +1374,9 @@
           "desc": "认证密码（可选）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/frpc/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/frpc/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/frpc/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/frpc/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/frpc/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/frpc/data.yml",
       "translations": {
         "en": {
           "name": "frp (frpc client)",
@@ -1446,9 +1446,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gameservermanager/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gameservermanager/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gameservermanager/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gameservermanager/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gameservermanager/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gameservermanager/data.yml",
       "translations": {
         "en": {
           "description": "A next-generation game server management platform (GSM3) supporting one-click deployment, monitoring and scheduling of multiple game server types, with web UI on port 3001.",
@@ -1519,9 +1519,9 @@
           "desc": "SSH 域名"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitea/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitea/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitea/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitea/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitea/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitea/data.yml",
       "translations": {
         "en": {
           "description": "A lightweight, fast, self-hosted Git service with low memory usage and easy installation. It supports repositories, Issues, PRs, CI, Wiki and Actions, making it an ideal choice for building a private code hosting platform.",
@@ -1595,9 +1595,9 @@
           "desc": "Runner 注册令牌（必填）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitea-runner/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitea-runner/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitea-runner/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitea-runner/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitea-runner/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitea-runner/data.yml",
       "translations": {
         "en": {
           "description": "A runner for Gitea Actions that executes CI/CD pipelines for Gitea repositories locally or on a dedicated machine. You must first register the runner on Gitea to obtain a token.",
@@ -1675,9 +1675,9 @@
           "desc": "root 初始密码"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitlab/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitlab/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/gitlab/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitlab/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitlab/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/gitlab/data.yml",
       "translations": {
         "en": {
           "description": "A complete DevOps lifecycle platform integrating code repositories, CI/CD, container images, Issues and Wiki, suitable for team self-hosting. It has a relatively high memory footprint; 4GB or more is recommended.",
@@ -1749,9 +1749,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/graw/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/graw/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/graw/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/graw/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/graw/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/graw/data.yml",
       "translations": {
         "en": {
           "name": "Graw (joke placeholder)",
@@ -1817,9 +1817,9 @@
           "desc": "需要启用的插件"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/halo/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/halo/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/halo/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/halo/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/halo/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/halo/data.yml",
       "translations": {
         "en": {
           "description": "A modern, clean Java blog system built on Spring Boot with a rich theme and plugin ecosystem, suitable for personal blogs and content creation.",
@@ -1882,9 +1882,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/hermes-agent/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/hermes-agent/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/hermes-agent/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/hermes-agent/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/hermes-agent/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/hermes-agent/data.yml",
       "translations": {
         "en": {
           "description": "An open-source self-improving AI Agent from Nous Research supporting multi-platform message gateways (Telegram / Discord, etc.), MCP tools, skills and a memory system, and can be self-hosted.",
@@ -1949,9 +1949,9 @@
           "desc": "时区"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/home-assistant/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/home-assistant/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/home-assistant/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/home-assistant/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/home-assistant/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/home-assistant/data.yml",
       "translations": {
         "en": {
           "description": "An open-source home automation platform supporting integration with thousands of devices, automation rules, dashboards and voice assistants. It is the core hub of a smart home.",
@@ -2014,9 +2014,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/it-tools/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/it-tools/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/it-tools/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/it-tools/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/it-tools/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/it-tools/data.yml",
       "translations": {
         "en": {
           "description": "A toolbox for developers integrating over a hundred common tools such as JSON formatting, JWT parsing, Base64 encode/decode, hash calculation and QR code generation. Everything runs locally in the browser.",
@@ -2080,9 +2080,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jaeger/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jaeger/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jaeger/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jaeger/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jaeger/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jaeger/data.yml",
       "translations": {
         "en": {
           "description": "An open-source distributed tracing system. The all-in-one mode works out of the box, providing a web UI (16686) and OTLP ingestion (4317/4318).",
@@ -2141,9 +2141,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jumpserver/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jumpserver/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jumpserver/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jumpserver/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jumpserver/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jumpserver/data.yml",
       "translations": {
         "en": {
           "description": "A widely popular open-source bastion host (PAM) providing asset management, account hosting, operation audit and ticket approval. It serves as a secure operations entry point.",
@@ -2197,9 +2197,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jupyter-notebook/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jupyter-notebook/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/jupyter-notebook/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jupyter-notebook/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jupyter-notebook/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/jupyter-notebook/data.yml",
       "translations": {
         "en": {
           "description": "A browser-based interactive notebook supporting mixed authoring of Python code, visualizations and Markdown documents. It is a common tool for data science, teaching and research.",
@@ -2259,9 +2259,9 @@
           "desc": "Elasticsearch 地址（可填服务名，如 http://elasticsearch:9200）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/kibana/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/kibana/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/kibana/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/kibana/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/kibana/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/kibana/data.yml",
       "translations": {
         "en": {
           "description": "The data visualization and exploration platform of the Elastic ecosystem, used together with Elasticsearch. It provides charts, dashboards, log analysis and alerting, serving as the visualization entry point of the ELK stack.",
@@ -2324,9 +2324,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/kirara-ai/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/kirara-ai/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/kirara-ai/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/kirara-ai/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/kirara-ai/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/kirara-ai/data.yml",
       "translations": {
         "en": {
           "description": "A multi-platform chatbot framework that connects LLMs, supporting QQ, Telegram, WeCom and more. It comes with a built-in WebUI (8080), workflow orchestration and a plugin ecosystem.",
@@ -2391,9 +2391,9 @@
           "desc": "超级用户密码（首次启动自动创建）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/linkding/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/linkding/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/linkding/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/linkding/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/linkding/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/linkding/data.yml",
       "translations": {
         "en": {
           "description": "A self-hosted lightweight bookmark manager supporting tags, search, archiving and automatic fetching of webpage metadata. It uses SQLite by default, with PostgreSQL as an option.",
@@ -2459,9 +2459,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/llama-cpp/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/llama-cpp/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/llama-cpp/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/llama-cpp/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/llama-cpp/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/llama-cpp/data.yml",
       "translations": {
         "en": {
           "description": "A C/C++ LLM inference engine that runs various open-source models locally in GGUF format. It has a built-in OpenAI-compatible HTTP server for offline private AI deployment.",
@@ -2515,9 +2515,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/lsky-pro/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/lsky-pro/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/lsky-pro/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/lsky-pro/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/lsky-pro/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/lsky-pro/data.yml",
       "translations": {
         "en": {
           "name": "Lsky Pro",
@@ -2588,9 +2588,9 @@
           "desc": "默认数据库"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mariadb/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mariadb/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mariadb/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mariadb/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mariadb/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mariadb/data.yml",
       "translations": {
         "en": {
           "description": "The community branch of MySQL, fully compatible while adding more storage engines and performance optimizations. It is the default database of many Linux distributions. This template uses the official MariaDB 11 image.",
@@ -2662,9 +2662,9 @@
           "desc": "对接 One API 的地址（可选）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/maxkb/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/maxkb/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/maxkb/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/maxkb/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/maxkb/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/maxkb/data.yml",
       "translations": {
         "en": {
           "description": "A powerful, easy-to-use enterprise agent platform from 1Panel supporting knowledge base RAG, conversational application orchestration and multiple model integrations. The image bundles a PostgreSQL database.",
@@ -2748,9 +2748,9 @@
           "desc": "前端地址"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mblog-backend/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mblog-backend/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mblog-backend/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mblog-backend/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mblog-backend/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mblog-backend/data.yml",
       "translations": {
         "en": {
           "description": "An open-source minimalistic Moments/Weibo-style social backend supporting image-text posting, following and a public feed. It can be self-hosted and requires a MySQL database.",
@@ -2822,9 +2822,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mcsmanager/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mcsmanager/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mcsmanager/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mcsmanager/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mcsmanager/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mcsmanager/data.yml",
       "translations": {
         "en": {
           "description": "A web management panel for game servers supporting one-click installation, start/stop, backup and file management for multiple game server types. The panel listens on port 23333.",
@@ -2889,9 +2889,9 @@
           "desc": "内存限制（MB）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/memcached/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/memcached/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/memcached/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/memcached/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/memcached/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/memcached/data.yml",
       "translations": {
         "en": {
           "description": "A high-performance distributed in-memory caching system that caches data as key-value pairs. It is commonly used to accelerate database queries and web application responses, with a default port of 11211.",
@@ -2953,9 +2953,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/metersphere/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/metersphere/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/metersphere/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/metersphere/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/metersphere/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/metersphere/data.yml",
       "translations": {
         "en": {
           "description": "A next-generation open-source continuous testing platform covering API, performance, UI and test tracking for one-stop quality assurance. The installation package bundles MySQL, Redis and other dependencies.",
@@ -3019,9 +3019,9 @@
           "desc": "root 密码"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mysql/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mysql/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/mysql/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mysql/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mysql/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/mysql/data.yml",
       "translations": {
         "en": {
           "description": "The world's most popular open-source relational database management system, widely used across web applications, enterprise systems and data warehouses. This template uses the official MySQL 8 image and persists data to a local data directory.",
@@ -3095,9 +3095,9 @@
           "desc": "时区"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/n8n/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/n8n/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/n8n/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/n8n/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/n8n/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/n8n/data.yml",
       "translations": {
         "en": {
           "description": "An open-source workflow automation platform that connects apps, data and AI through visual nodes. It supports 400+ integrations and can be self-hosted.",
@@ -3163,9 +3163,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nanobot/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nanobot/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nanobot/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nanobot/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nanobot/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nanobot/data.yml",
       "translations": {
         "en": {
           "description": "An ultra-lightweight, self-hosted personal AI agent framework from HKUDS. It provides a WebUI (8765) and WebSocket, supports tool calling and local deployment with extremely low resource usage.",
@@ -3229,9 +3229,9 @@
           "desc": "会话密钥（建议设置）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/new-api/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/new-api/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/new-api/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/new-api/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/new-api/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/new-api/data.yml",
       "translations": {
         "en": {
           "description": "A next-generation LLM API gateway and AI asset management platform supporting unified access to multiple models, token management, channel distribution, usage statistics and billing. It can connect to various models such as OpenAI and DeepSeek.",
@@ -3294,9 +3294,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nextcloud/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nextcloud/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nextcloud/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nextcloud/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nextcloud/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nextcloud/data.yml",
       "translations": {
         "en": {
           "description": "A self-hosted cloud drive and collaboration platform supporting file synchronization, sharing, online documents, calendar and contacts, letting you stay in full control of your data.",
@@ -3355,9 +3355,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nezha/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nezha/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nezha/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nezha/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nezha/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nezha/data.yml",
       "translations": {
         "en": {
           "name": "Nezha Monitor",
@@ -3427,9 +3427,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nginx-proxy-manager/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nginx-proxy-manager/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nginx-proxy-manager/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nginx-proxy-manager/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nginx-proxy-manager/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nginx-proxy-manager/data.yml",
       "translations": {
         "en": {
           "description": "An easy-to-use Nginx reverse proxy and free SSL certificate management panel with a visual interface for configuring domain forwarding, wildcard resolution and Let's Encrypt certificates.",
@@ -3495,9 +3495,9 @@
           "desc": "数据库连接串（默认 SQLite）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nocodb/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nocodb/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nocodb/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nocodb/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nocodb/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nocodb/data.yml",
       "translations": {
         "en": {
           "description": "An open-source Airtable alternative that turns databases into visual spreadsheets. Supporting MySQL / PostgreSQL / SQLite, it lets you build data applications by drag and drop and manage data without coding.",
@@ -3561,9 +3561,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/node-red/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/node-red/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/node-red/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/node-red/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/node-red/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/node-red/data.yml",
       "translations": {
         "en": {
           "description": "A Node.js-based flow-based programming tool that connects devices, APIs and services by dragging nodes. It is suitable for IoT, automation and data-flow processing.",
@@ -3622,9 +3622,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nps/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nps/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/nps/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nps/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nps/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/nps/data.yml",
       "translations": {
         "en": {
           "name": "nps (intranet penetration)",
@@ -3689,9 +3689,9 @@
           "desc": "会话密钥（建议设置）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/one-api/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/one-api/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/one-api/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/one-api/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/one-api/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/one-api/data.yml",
       "translations": {
         "en": {
           "description": "An OpenAI API management and distribution system supporting unified access to multiple models, token management and quota statistics. It can convert various models into the OpenAI format for external invocation.",
@@ -3760,9 +3760,9 @@
           "desc": "Ollama 地址（可选）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/open-webui/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/open-webui/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/open-webui/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/open-webui/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/open-webui/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/open-webui/data.yml",
       "translations": {
         "en": {
           "description": "An extensible, feature-rich and user-friendly self-hosted AI web interface supporting Ollama and OpenAI-compatible endpoints, offering multi-user support, RAG, model management and conversation history.",
@@ -3825,9 +3825,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/openclaw/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/openclaw/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/openclaw/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/openclaw/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/openclaw/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/openclaw/data.yml",
       "translations": {
         "en": {
           "description": "A personal AI assistant that runs on your own devices, with tool invocation, DM pairing and autonomous execution capabilities. The official project provides prebuilt ghcr images.",
@@ -3881,9 +3881,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/opengist/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/opengist/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/opengist/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/opengist/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/opengist/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/opengist/data.yml",
       "translations": {
         "en": {
           "description": "A self-hosted code snippet sharing platform similar to GitHub Gist. It supports anonymous / logged-in snippet creation, syntax highlighting and comments, and is backed by Git storage.",
@@ -3948,9 +3948,9 @@
           "desc": "文件权限掩码"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/openlist/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/openlist/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/openlist/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/openlist/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/openlist/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/openlist/data.yml",
       "translations": {
         "en": {
           "description": "A community fork of AList, a cloud drive aggregation and file listing program supporting dozens of storage backends including Aliyun Drive, OneDrive, Baidu Drive, Quark, 115 and WebDAV, with online preview and WebDAV capabilities.",
@@ -4042,9 +4042,9 @@
           "desc": "访问地址"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/outline/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/outline/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/outline/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/outline/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/outline/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/outline/data.yml",
       "translations": {
         "en": {
           "description": "A modern team knowledge base and Wiki platform supporting real-time collaborative Markdown editing, full-text search and rich integrations. It requires PostgreSQL and Redis.",
@@ -4145,9 +4145,9 @@
           "desc": "是否社区服务器"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/palworld-server-docker/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/palworld-server-docker/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/palworld-server-docker/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/palworld-server-docker/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/palworld-server-docker/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/palworld-server-docker/data.yml",
       "translations": {
         "en": {
           "description": "The dedicated server Docker image for Palworld, with built-in SteamCMD auto-download and updates of the server. It provides the game (8211/udp), query and RCON ports.",
@@ -4222,9 +4222,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/palworld-server-tool/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/palworld-server-tool/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/palworld-server-tool/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/palworld-server-tool/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/palworld-server-tool/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/palworld-server-tool/data.yml",
       "translations": {
         "en": {
           "description": "A Palworld server management tool providing a web management interface (8080) and an Agent (8081). You can view players, economy, save backups and game status.",
@@ -4294,9 +4294,9 @@
           "desc": "允许连接任意服务器（1=是）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/phpmyadmin/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/phpmyadmin/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/phpmyadmin/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/phpmyadmin/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/phpmyadmin/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/phpmyadmin/data.yml",
       "translations": {
         "en": {
           "description": "A PHP-based visual web management tool for MySQL / MariaDB supporting management of databases, tables, SQL, users and import/export. It requires connecting to an external database.",
@@ -4359,9 +4359,9 @@
       ],
       "ports": [],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pixivd/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pixivd/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pixivd/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pixivd/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pixivd/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pixivd/data.yml",
       "translations": {
         "en": {
           "description": "A Pixiv command-line batch download tool (official ghcr image) supporting bulk download of illustrations by artist ID and daily / historical rankings. The container runs in keep-alive mode; after installation run the pixivd command in the container terminal (e.g. pixivd <UID> or pixivd -r). Downloads are saved in the illustrations directory.",
@@ -4405,9 +4405,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pixivfe/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pixivfe/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pixivfe/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pixivfe/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pixivfe/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pixivfe/data.yml",
       "translations": {
         "en": {
           "description": "An open-source alternative frontend for pixiv that protects privacy and allows anonymous browsing without logging in. All requests are performed server-side; it is lightweight, modern and supports multi-architecture images.",
@@ -4461,9 +4461,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/portainer/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/portainer/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/portainer/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/portainer/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/portainer/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/portainer/data.yml",
       "translations": {
         "en": {
           "description": "The most popular visual panel for Docker / Kubernetes, providing one-stop management of containers, images, networks, volumes and stacks. Its intuitive interface makes it friendly for beginners.",
@@ -4537,9 +4537,9 @@
           "desc": "默认数据库"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/postgres/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/postgres/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/postgres/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/postgres/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/postgres/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/postgres/data.yml",
       "translations": {
         "en": {
           "description": "A powerful open-source relational database renowned for its reliability and rich data types, supporting complex queries, transactions, extensions and full-text search. This template uses the official PostgreSQL 16 image.",
@@ -4624,9 +4624,9 @@
           "desc": "服务端口"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pppixiv/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pppixiv/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/pppixiv/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pppixiv/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pppixiv/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/pppixiv/data.yml",
       "translations": {
         "en": {
           "description": "A Pixiv illustration batch download tool with a built-in web management interface (/dashboard). Enter an artist UID to batch download all of their illustrations with preview support. It requires configuring your Pixiv account and password, and a proxy is needed to access Pixiv from mainland China.",
@@ -4695,9 +4695,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/qinglong/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/qinglong/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/qinglong/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/qinglong/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/qinglong/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/qinglong/data.yml",
       "translations": {
         "en": {
           "name": "Qinglong Panel",
@@ -4759,9 +4759,9 @@
           "desc": "访问 Token（建议设置）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/qwenpaw/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/qwenpaw/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/qwenpaw/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/qwenpaw/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/qwenpaw/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/qwenpaw/data.yml",
       "translations": {
         "en": {
           "description": "An open-source personal AI assistant from Tongyi (Alibaba) supporting local or cloud deployment, multi-tool invocation and conversation orchestration. The image bundles an OpenAI-compatible interface.",
@@ -4830,9 +4830,9 @@
           "desc": "管理密码（建议设置）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/reader/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/reader/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/reader/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/reader/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/reader/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/reader/data.yml",
       "translations": {
         "en": {
           "description": "A self-hosted online reading site supporting book source management, serial tracking, reading progress synchronization and web reading. Data is stored in a local directory.",
@@ -4905,9 +4905,9 @@
           "desc": "访问密码（留空则不启用）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/redis/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/redis/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/redis/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/redis/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/redis/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/redis/data.yml",
       "translations": {
         "en": {
           "description": "A high-performance open-source in-memory key-value database supporting data structures such as strings, hashes, lists and sets. It is widely used as a cache, message queue and session store. This template uses the official Redis 7 image.",
@@ -4971,9 +4971,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/rsshub/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/rsshub/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/rsshub/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/rsshub/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/rsshub/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/rsshub/data.yml",
       "translations": {
         "en": {
           "description": "Everything into RSS. Generate RSS subscriptions for various content sources (websites, social platforms, blogs, etc.) and aggregate every update you care about.",
@@ -5030,9 +5030,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sbox-community/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sbox-community/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sbox-community/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sbox-community/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sbox-community/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sbox-community/data.yml",
       "translations": {
         "en": {
           "description": "A Flask-based Scratch creator community supporting work publishing, communication and showcasing. It is the community side of the ZeroCat ecosystem and is currently only available for source-code deployment.",
@@ -5097,9 +5097,9 @@
           "desc": "默认根目录"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sftpgo/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sftpgo/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sftpgo/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sftpgo/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sftpgo/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sftpgo/data.yml",
       "translations": {
         "en": {
           "description": "A feature-rich SFTP / HTTP / FTP server supporting local filesystems as well as storage backends such as S3, WebDAV and Google Drive. It has a built-in web management interface and virtual users.",
@@ -5165,9 +5165,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sqlbot/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sqlbot/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sqlbot/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sqlbot/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sqlbot/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sqlbot/data.yml",
       "translations": {
         "en": {
           "description": "An intelligent data query system based on LLM and RAG from the DataEase team. Query databases with natural language and generate charts. The image bundles PostgreSQL.",
@@ -5221,9 +5221,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/stirling-pdf/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/stirling-pdf/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/stirling-pdf/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/stirling-pdf/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/stirling-pdf/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/stirling-pdf/data.yml",
       "translations": {
         "en": {
           "description": "A powerful local PDF toolbox supporting 50+ operations such as merge, split, compress, convert, encrypt, watermark and OCR. All processing is done locally to protect privacy.",
@@ -5277,9 +5277,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sub2api/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sub2api/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sub2api/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sub2api/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sub2api/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sub2api/data.yml",
       "translations": {
         "en": {
           "description": "An AI API gateway that converts subscription accounts into unified API keys. It supports account grouping, load balancing and quota statistics, and requires PostgreSQL and Redis.",
@@ -5333,9 +5333,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sun-panel/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sun-panel/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/sun-panel/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sun-panel/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sun-panel/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/sun-panel/data.yml",
       "translations": {
         "en": {
           "description": "A server / NAS navigation panel and browser homepage. It is clean and beautiful, supporting icon management, internal/external network link switching and built-in widgets, with extremely low resource usage.",
@@ -5389,9 +5389,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/tailchat/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/tailchat/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/tailchat/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/tailchat/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/tailchat/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/tailchat/data.yml",
       "translations": {
         "en": {
           "description": "An open-source next-generation IM and collaboration platform supporting groups, channels, voice, plugins and bots. It can be fully self-hosted to build your own private communication space.",
@@ -5446,9 +5446,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/twikoo/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/twikoo/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/twikoo/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/twikoo/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/twikoo/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/twikoo/data.yml",
       "translations": {
         "en": {
           "description": "A simple and secure comment system for static websites. It supports post comments, likes, emojis and email notifications. Data is stored in local JSON files with extremely low resource usage.",
@@ -5508,9 +5508,9 @@
           "desc": "数据加密盐值（首次部署请修改）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/umami/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/umami/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/umami/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/umami/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/umami/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/umami/data.yml",
       "translations": {
         "en": {
           "description": "An open-source, privacy-focused website traffic analytics tool that is lightweight and modern. It supports multiple sites, event tracking and custom charts, with full ownership of your data. This template bundles a PostgreSQL database.",
@@ -5573,9 +5573,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/upage/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/upage/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/upage/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/upage/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/upage/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/upage/data.yml",
       "translations": {
         "en": {
           "description": "A visual website-building platform based on LLMs from the Halo team. Generate web pages through conversational description, with built-in AI website-building capabilities.",
@@ -5629,9 +5629,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/uptime-kuma/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/uptime-kuma/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/uptime-kuma/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/uptime-kuma/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/uptime-kuma/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/uptime-kuma/data.yml",
       "translations": {
         "en": {
           "description": "A self-hosted website / service availability monitoring tool supporting protocols such as HTTP, TCP, Ping and DNS, with notifications, alerting and status pages.",
@@ -5694,9 +5694,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/uuwaf/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/uuwaf/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/uuwaf/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/uuwaf/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/uuwaf/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/uuwaf/data.yml",
       "translations": {
         "en": {
           "description": "A free, open-source industrial-grade web application firewall providing WAF rule protection, CC attack defense and visual security reports. The management interface listens on port 4443.",
@@ -5756,9 +5756,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/verdaccio/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/verdaccio/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/verdaccio/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/verdaccio/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/verdaccio/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/verdaccio/data.yml",
       "translations": {
         "en": {
           "description": "A lightweight, extensible private npm registry proxy that lets you set up your own Node package source locally or on an intranet, supporting proxying and caching of public npm packages.",
@@ -5823,9 +5823,9 @@
           "desc": "检查间隔（秒）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/watchtower/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/watchtower/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/watchtower/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/watchtower/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/watchtower/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/watchtower/data.yml",
       "translations": {
         "en": {
           "description": "Automatically monitors running containers and pulls and rebuilds them when their base image releases a new version. It keeps self-hosted applications up to date and avoids missing security updates.",
@@ -5906,9 +5906,9 @@
           "desc": "数据库名"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/wordpress/icon.svg",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/wordpress/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/wordpress/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/wordpress/icon.svg",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/wordpress/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/wordpress/data.yml",
       "translations": {
         "en": {
           "description": "The most widely used open-source site building and content management system in the world, with an extremely rich ecosystem of plugins and themes. Suitable for blogs, corporate sites, e-commerce and more. This template bundles a MySQL database.",
@@ -5979,9 +5979,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zabbix/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zabbix/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zabbix/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zabbix/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zabbix/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zabbix/data.yml",
       "translations": {
         "en": {
           "description": "An enterprise-grade open-source monitoring solution supporting monitoring of hosts, networks, applications and databases with multi-channel alerting and built-in visual dashboards. This template bundles a PostgreSQL database and exposes the web on port 8080.",
@@ -6040,9 +6040,9 @@
         }
       ],
       "env": [],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zakura/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zakura/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zakura/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zakura/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zakura/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zakura/data.yml",
       "translations": {
         "en": {
           "description": "An AI orchestration platform that collaboratively boosts agent intelligence. It provides an API (8787) and Web (3001) interface, supporting multi-agent collaboration and automated orchestration.",
@@ -6105,9 +6105,9 @@
           "desc": "是否使用内置数据库（1=内置）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zentaopms/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zentaopms/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zentaopms/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zentaopms/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zentaopms/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zentaopms/data.yml",
       "translations": {
         "en": {
           "name": "ZenTao",
@@ -6180,9 +6180,9 @@
           "desc": "MySQL 连接串（必填，如 mysql://root:pwd@host:3306/zerocat）"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zerocat/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zerocat/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/zerocat/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zerocat/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zerocat/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/zerocat/data.yml",
       "translations": {
         "en": {
           "name": "ZeroCat Programming Community",
@@ -6267,9 +6267,9 @@
           "desc": "文件权限掩码"
         }
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/alist/icon.png",
-      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/alist/docker-compose.yml",
-      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/apps/alist/data.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/alist/icon.png",
+      "compose_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/alist/docker-compose.yml",
+      "data_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/apps/alist/data.yml",
       "translations": {
         "en": {
           "description": "A file listing and sharing program with multi-storage support, aggregating popular storage services such as Aliyun Drive, Baidu Drive, OneDrive and Quark. It comes with a built-in web interface, WebDAV support and offline downloads.",
@@ -6322,13 +6322,14 @@
       "version": "1.0.0",
       "author": "Graw Team",
       "homepage": "https://github.com/wuhulab/Graw",
+      "source": "",
       "tags": [
         "插件",
         "AI",
         "官方"
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/ai-assistant/icon.svg",
-      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/ai-assistant/plugin.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/ai-assistant/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/ai-assistant/plugin.yml",
       "translations": {
         "en": {
           "name": "AI Assistant",
@@ -6340,24 +6341,25 @@
     {
       "id": "foxcode",
       "name": "Foxcode",
-      "description": "将 Foxcode 拆分为按需安装的插件：安装后桌面与面板侧边栏自动出现「Foxcode」入口， 点击打开终端并自动输入 foxcode 命令启动（首次提示需要 pip install foxcode2）。",
+      "description": "Foxcode 编码助手插件：安装后在桌面与面板侧边栏出现「Foxcode」入口， 点击打开终端并自动输入 foxcode 命令启动（首次使用提示需要 pip install foxcode2）。",
       "category": "插件专区",
       "kind": "panel",
       "module": "foxcode",
       "version": "1.0.0",
-      "author": "Graw Team",
-      "homepage": "https://github.com/wuhulab/Graw",
+      "author": "wuhulab",
+      "homepage": "https://github.com/wuhulab/Graw-Plugin-FoxCode",
+      "source": "https://github.com/wuhulab/Graw-Plugin-FoxCode",
       "tags": [
         "插件",
         "工具",
-        "官方"
+        "社区"
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/foxcode/icon.svg",
-      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/foxcode/plugin.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/foxcode/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/foxcode/plugin.yml",
       "translations": {
         "en": {
           "name": "Foxcode",
-          "description": "Splits Foxcode out of the panel core into an on-demand plugin: installing it adds the \"Foxcode\" entry to the desktop and sidebar. Clicking opens a terminal and automatically runs the foxcode command (reminding to pip install foxcode2 on first use).",
+          "description": "Foxcode coding assistant plugin: installing it adds the \"Foxcode\" entry to the desktop and sidebar. Clicking opens a terminal and automatically runs the foxcode command (reminding to pip install foxcode2 on first use).",
           "category": "Plugin Zone"
         }
       }
@@ -6372,13 +6374,14 @@
       "version": "1.0.0",
       "author": "Graw Team",
       "homepage": "https://github.com/wuhulab/Graw",
+      "source": "",
       "tags": [
         "插件",
         "网络",
         "官方"
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/frp/icon.svg",
-      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/frp/plugin.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/frp/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/frp/plugin.yml",
       "translations": {
         "en": {
           "name": "FRP Intranet Tunneling",
@@ -6397,13 +6400,14 @@
       "version": "1.0.0",
       "author": "Graw Team",
       "homepage": "https://github.com/wuhulab/Graw",
+      "source": "",
       "tags": [
         "插件",
         "网络",
         "官方"
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/netmap/icon.svg",
-      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/netmap/plugin.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/netmap/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/netmap/plugin.yml",
       "translations": {
         "en": {
           "name": "Intranet Mapping",
@@ -6422,13 +6426,14 @@
       "version": "1.0.0",
       "author": "Graw Team",
       "homepage": "https://github.com/wuhulab/Graw",
+      "source": "",
       "tags": [
         "插件",
         "网络",
         "官方"
       ],
-      "icon": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/vpn/icon.svg",
-      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw/gh-pages/plugins/vpn/plugin.yml",
+      "icon": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/vpn/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/wuhulab/Graw-app-store/gh-pages/plugins/vpn/plugin.yml",
       "translations": {
         "en": {
           "name": "VPN Forwarding Policy",
