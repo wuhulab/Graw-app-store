@@ -1,0 +1,6 @@
+name: "AI Assistant"
+description: >
+  Splits the AI assistant out of the panel core into an on-demand plugin: manage OpenAI-compatible
+  model accounts and test chat, inspect NVIDIA GPU status, and register MCP HTTP endpoints with
+  connectivity tests. Installing it adds the "AI Assistant" entry.
+category: "Plugin Zone"

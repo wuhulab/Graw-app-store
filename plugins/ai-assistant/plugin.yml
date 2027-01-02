@@ -1,0 +1,21 @@
+# ============================================================
+# Graw 插件专区 - AI 助手（面板插件）
+# ============================================================
+
+api_version: 1
+id: ai-assistant
+name: "AI 助手"
+version: "1.0.0"
+kind: panel
+module: ai
+category: "插件专区"
+author: "Graw Team"
+description: >
+  将 AI 助手拆分为按需安装的插件：管理 OpenAI 兼容模型账号并做对话测试、
+  查看 NVIDIA GPU 状态、登记 MCP HTTP 端点并测试连通性。安装后出现「AI 助手」入口。
+homepage: "https://github.com/wuhulab/Graw"
+
+tags:
+  - "插件"
+  - "AI"
+  - "官方"
