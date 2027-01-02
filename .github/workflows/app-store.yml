@@ -66,6 +66,7 @@ jobs:
           cp index.json /tmp/ghpages/index.json
           cp index.html /tmp/ghpages/index.html
           cp -r apps /tmp/ghpages/apps
+          cp -r plugins /tmp/ghpages/plugins
           cd /tmp/ghpages
           git init -q -b gh-pages
           git config user.name "github-actions[bot]"
